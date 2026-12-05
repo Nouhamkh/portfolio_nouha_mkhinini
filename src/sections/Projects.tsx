@@ -42,14 +42,26 @@ const projects: Project[] = [
   category: 'Purple Teaming',
   linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_purple-team-lab-attack-simulation-detection-ugcPost-7446589428330061824-81kb?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6s',
  },
+
   {
     id: '4',
-    title: 'Vulnerability management program',
-    shortDescription: 'Scanning, prioritization, and tracking for critical assets.',
+    title: 'SOC Alert Triage & Investigation',
+    shortDescription:
+      'Investigated suspicious Windows authentication activity, correlated security events, assessed incident severity, and documented escalation recommendations.',
     longDescription:
-      'Set up recurring scans, risk-based prioritization (CVSS + context), and tracking in a central register. Aligned with patching cycles and provided metrics for leadership.',
-    tags: ['Vuln scanning', 'Prioritization', 'Metrics'],
-    category: 'Network Security',
+      'Conducted an evidence-based SOC investigation using simulated Windows Security logs from a fictional Active Directory environment. Analyzed Event IDs 4625 (failed logons), 4624 (successful logon), and 5140 (network share access) to reconstruct the activity timeline and correlate authentication events. Evaluated competing threat hypotheses, including outdated credentials, unauthorized valid-account use, and password guessing. Mapped potential behaviors to MITRE ATT&CK, assessed severity, documented investigative limitations, and produced a formal incident investigation report with recommendations for L2 escalation and further analysis.',
+    tags: [
+      'SOC Operations',
+      'Alert Triage',
+      'Windows Event Logs',
+      'Incident Investigation',
+      'MITRE ATT&CK',
+      'Event Correlation',
+      'Incident Reporting',
+    ],
+    category: 'Incident Response',
+    githubUrl:
+      'https://github.com/nouham/soc-analyst-l1-portfolio/tree/main/01-alert-triage',
   },
 ]
 
