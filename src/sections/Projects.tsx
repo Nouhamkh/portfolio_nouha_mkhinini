@@ -8,7 +8,8 @@ export type Project = {
   longDescription: string
   tags: string[]
   category: string
-  linkedinUrl?: string  // optional so projects without a link still work
+  linkedinUrl?: string
+  githubUrl?: string
 }
 
 const projects: Project[] = [
