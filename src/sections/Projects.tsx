@@ -13,39 +13,8 @@ export type Project = {
 }
 
 const projects: Project[] = [
- {
+  {
     id: '1',
-    title: 'Custom Detection-as-Code Pipeline',
-    shortDescription: 'Full detection engineering workflow with Sigma rules, CI/CD validation, and MITRE ATT&CK simulation.',
-    longDescription:
-      'Built a detection engineering pipeline from scratch: spun up a virtualized attack environment using Atomic Red Team to simulate MITRE ATT&CK techniques, ingested logs into Elastic/Splunk, and authored Sigma rules to detect each technique. Integrated GitHub Actions to automatically validate rules against test logs before deployment. Documented false positive rates and tuning decisions throughout.',
-    tags: ['Sigma Rules', 'Elastic/Splunk', 'CI/CD', 'MITRE ATT&CK', 'Atomic Red Team'],
-    category: 'Detection & Monitoring',
-    linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_detection-as-code-soc-pipeline-lab-report-ugcPost-7438201334006210561-3K2J?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6s',
-  },
- {
-    id: '2',
-    title: 'End-to-End IR Simulation in Active Directory Lab',
-    shortDescription: 'Simulated a full ransomware attack chain in an AD environment and conducted a complete incident response investigation.',
-    longDescription:
-      'Built a multi-machine Active Directory lab (Windows 10, Windows Server 2008 R2, Windows Server 2019, Kali Linux) and simulated a full ransomware attack chain — from phishing-based initial access via malicious macro, Meterpreter session establishment, lateral movement, and domain compromise (including krbtgt hash exposure), through to ransomware deployment and file encryption. Conducted end-to-end incident response: reconstructed the attack timeline, identified IOCs, performed memory acquisition with WinPmem, and executed containment and remediation including SMBv1 hardening and persistence removal.',
-    tags: ['Active Directory', 'Incident Response', 'WinPmem', 'Windows Forensics', 'Meterpreter', 'IOC Analysis'],
-    category: 'Incident Response',
-    linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_soclabransomwareincidentresponsenouhamkhinin-ugcPost-7444089455948386304-RNB7?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6sl',
-  },
-  {
-  id: '3',
-  title: 'Purple Team Network Lab – Attack Simulation & Detection',
-  shortDescription: 'Simulated real-world attacks in a segmented network and evaluated detection using Wazuh and Suricata.',
-  longDescription:
-    'Designed and implemented a segmented purple team lab using pfSense (LAN, DMZ, Monitoring), with Kali Linux for attack simulation, a Windows 10 target, and Security Onion for centralized monitoring via Wazuh and Suricata. Executed attack scenarios and analyzed logs and alerts to assess detection coverage and visibility. Correlated events across tools, identified detection gaps, and improved detection strategies while documenting findings and tuning decisions.',
-  tags: ['pfSense', 'Wazuh', 'Suricata', 'Security Onion', 'Kali Linux', 'Network Segmentation', 'Detection Engineering'],
-  category: 'Purple Teaming',
-  linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_purple-team-lab-attack-simulation-detection-ugcPost-7446589428330061824-81kb?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6s',
- },
-
-  {
-    id: '4',
     title: 'SOC Alert Triage & Investigation',
     shortDescription:
       'Investigated suspicious Windows authentication activity, correlated security events, assessed incident severity, and documented escalation recommendations.',
@@ -64,6 +33,38 @@ const projects: Project[] = [
     githubUrl:
       'https://github.com/nouham/soc-analyst-l1-portfolio/',
   },
+ {
+    id: '2',
+    title: 'Custom Detection-as-Code Pipeline',
+    shortDescription: 'Full detection engineering workflow with Sigma rules, CI/CD validation, and MITRE ATT&CK simulation.',
+    longDescription:
+      'Built a detection engineering pipeline from scratch: spun up a virtualized attack environment using Atomic Red Team to simulate MITRE ATT&CK techniques, ingested logs into Elastic/Splunk, and authored Sigma rules to detect each technique. Integrated GitHub Actions to automatically validate rules against test logs before deployment. Documented false positive rates and tuning decisions throughout.',
+    tags: ['Sigma Rules', 'Elastic/Splunk', 'CI/CD', 'MITRE ATT&CK', 'Atomic Red Team'],
+    category: 'Detection & Monitoring',
+    linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_detection-as-code-soc-pipeline-lab-report-ugcPost-7438201334006210561-3K2J?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6s',
+  },
+ {
+    id: '3',
+    title: 'End-to-End IR Simulation in Active Directory Lab',
+    shortDescription: 'Simulated a full ransomware attack chain in an AD environment and conducted a complete incident response investigation.',
+    longDescription:
+      'Built a multi-machine Active Directory lab (Windows 10, Windows Server 2008 R2, Windows Server 2019, Kali Linux) and simulated a full ransomware attack chain — from phishing-based initial access via malicious macro, Meterpreter session establishment, lateral movement, and domain compromise (including krbtgt hash exposure), through to ransomware deployment and file encryption. Conducted end-to-end incident response: reconstructed the attack timeline, identified IOCs, performed memory acquisition with WinPmem, and executed containment and remediation including SMBv1 hardening and persistence removal.',
+    tags: ['Active Directory', 'Incident Response', 'WinPmem', 'Windows Forensics', 'Meterpreter', 'IOC Analysis'],
+    category: 'Incident Response',
+    linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_soclabransomwareincidentresponsenouhamkhinin-ugcPost-7444089455948386304-RNB7?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6sl',
+  },
+  {
+  id: '4',
+  title: 'Purple Team Network Lab – Attack Simulation & Detection',
+  shortDescription: 'Simulated real-world attacks in a segmented network and evaluated detection using Wazuh and Suricata.',
+  longDescription:
+    'Designed and implemented a segmented purple team lab using pfSense (LAN, DMZ, Monitoring), with Kali Linux for attack simulation, a Windows 10 target, and Security Onion for centralized monitoring via Wazuh and Suricata. Executed attack scenarios and analyzed logs and alerts to assess detection coverage and visibility. Correlated events across tools, identified detection gaps, and improved detection strategies while documenting findings and tuning decisions.',
+  tags: ['pfSense', 'Wazuh', 'Suricata', 'Security Onion', 'Kali Linux', 'Network Segmentation', 'Detection Engineering'],
+  category: 'Purple Teaming',
+  linkedinUrl: 'https://www.linkedin.com/posts/nouha-mkhinini_purple-team-lab-attack-simulation-detection-ugcPost-7446589428330061824-81kb?utm_source=share&utm_medium=member_desktop&rcm=ACoAADXiBBoBlCUZu-JQILhRWEYMTUzT5TqKg6s',
+ },
+
+  
 ]
 
 const Projects = () => {
